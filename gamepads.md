@@ -42,6 +42,7 @@ https://docs.google.com/spreadsheets/d/1S5LPfjb_nhbo3GPl6qI6S6OU3FLXQMeHuh8JBOZ3
 1. JoyXoff https://joyxoff.com/en/
 1. Keysticks https://keysticks.net/
 1. BthPS3 https://vigem.org/projects/BthPS3/Installation-Guide-Shibari-Edition/
+1. DsHidMini https://vigem.org/projects/DsHidMini/
 1. sc-controller https://github.com/kozec/sc-controller/releases/
 1. GLOSC https://alia5.github.io/GloSC/
  
