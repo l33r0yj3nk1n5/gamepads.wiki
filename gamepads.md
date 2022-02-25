@@ -38,6 +38,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?l=german&id=165238623
  
 ## Бесплатные ремапперы:
 1. Steam
+1. DualsenseX https://github.com/Paliverse/DualSenseX
 1. DS4Windows https://github.com/Ryochan7/DS4Windows/
 1. JoyShockMapper https://github.com/JibbSmart/JoyShockMapper
 1. InputMapper https://inputmapper.com/
